@@ -1,0 +1,42 @@
+{
+  "name": "pi-recap-line",
+  "version": "0.2.0",
+  "description": "One-sentence session recap for Pi: the agent states the session purpose and targets, shown above the input box",
+  "type": "module",
+  "license": "MIT",
+  "author": "Harry Deng",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mikasathebest/pi-recap-line.git"
+  },
+  "homepage": "https://github.com/Mikasathebest/pi-recap-line#readme",
+  "bugs": {
+    "url": "https://github.com/Mikasathebest/pi-recap-line/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "recap",
+    "summary",
+    "widget"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/recap.ts"
+    ],
+    "image": "https://raw.githubusercontent.com/Mikasathebest/pi-recap-line/main/assets/icon.png"
+  },
+  "files": [
+    "extensions",
+    "assets/icon.png",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
